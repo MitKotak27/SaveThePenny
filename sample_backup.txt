@@ -1,0 +1,8 @@
+Python is easy to learn. Python is powerful, and many beginners start their programming journey with Python.
+Good programmers write clean code, test it often, and keep learning every day.
+
+Our support team is always happy to help. For questions about the course, write to info@example.com or
+contact the instructor at maya.rao@learnpython.org. Python lovers, welcome!
+
+For billing issues, please email billing_team+python@school-demo.co.in with your name and receipt number.
+Remember: practice makes perfect, and perfect practice makes Python programmers confident.

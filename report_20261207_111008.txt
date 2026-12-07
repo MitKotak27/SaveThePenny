@@ -1,0 +1,81 @@
+===== TEXT FILE ANALYZER REPORT =====
+Generated : 2026-12-07 11:10:08
+File      : sample.txt
+
+FILE STATISTICS
+Lines      : 8
+Words      : 75
+Characters : 566
+
+UNIQUE WORDS (56)
+about, always, and, at, beginners, billing, clean, code, confident, contact, course, day, easy, email, every, for, good, happy, help, instructor, is, issues, it, journey, keep, learn, learning, lovers, makes, many, name, number, often, or, our, perfect, please, powerful, practice, programmers, programming, python, questions, receipt, remember, start, support, team, test, the, their, to, welcome, with, write, your
+
+WORD FREQUENCY
+python         5
+and            4
+is             3
+to             3
+for            2
+makes          2
+perfect        2
+practice       2
+programmers    2
+the            2
+with           2
+write          2
+about          1
+always         1
+at             1
+beginners      1
+billing        1
+clean          1
+code           1
+confident      1
+contact        1
+course         1
+day            1
+easy           1
+email          1
+every          1
+good           1
+happy          1
+help           1
+instructor     1
+issues         1
+it             1
+journey        1
+keep           1
+learn          1
+learning       1
+lovers         1
+many           1
+name           1
+number         1
+often          1
+or             1
+our            1
+please         1
+powerful       1
+programming    1
+questions      1
+receipt        1
+remember       1
+start          1
+support        1
+team           1
+test           1
+their          1
+welcome        1
+your           1
+
+TOP 5 WORDS
+1. python (5)
+2. and (4)
+3. is (3)
+4. to (3)
+5. for (2)
+
+EMAIL IDS (3)
+info@example.com
+maya.rao@learnpython.org
+billing_team+python@school-demo.co.in
